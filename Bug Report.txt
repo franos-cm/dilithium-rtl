@@ -1,0 +1,15 @@
+
+
+Attention: Francisco Cavalheiro Mariani
+
+I have found a bug in this code which I would like to report but I'm unsure if it is a security issue or not. AI says it potentially is.
+
+As there is a possibility of it being a security issue, I don't want to publicly list the bug here now without speaking with you first.
+
+The bug is triggered in Key Gen in 0.098% cases in ML-DSA-44 and 0.34% of cases in ML-DSA-87.
+
+Can you email me: dilithium.bug@thebat.biz
+
+Thanks,
+
+Colin
